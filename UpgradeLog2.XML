@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="DigiArchive">
+</Property><Property Name="Solution File" Value="E:\Exit Final\DigiArchive\DigiArchive\DigiArchive.sln">
+</Property><Property Name="User Options File" Value="E:\Exit Final\DigiArchive\DigiArchive\DigiArchive.suo">
+</Property><Property Name="Date" Value="Wednesday, October 28, 2015">
+</Property><Property Name="Time" Value="17:08 PM">
+</Property><Property Name="Log Number" Value="2">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="DigiArchive.sln" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\DigiArchive.sln">
+</Event><Event ErrorLevel="0" Project="" Source="DigiArchive.suo" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\DigiArchive.suo">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="DigiArchive.vbproj" Description="Project file successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\DigiArchive.vbproj">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="DigiArchive.vbproj.user" Description="Project user file successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\DigiArchive.vbproj.user">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLBase.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLBase.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLMenu.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLMenu.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLSecurity.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLSecurity.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLForms.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLForms.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLEmployees.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLEmployees.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLGroups.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLGroups.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLUsers.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLUsers.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Classes\BLLDigiArchive.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Classes\BLLDigiArchive.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAttributeType.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAttributeType.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAttributeType.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAttributeType.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmReportFilter.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmReportFilter.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmReportFilter.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmReportFilter.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmDataApproval.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmDataApproval.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmDataApproval.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmDataApproval.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmDataEntry.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmDataEntry.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmDataEntry.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmDataEntry.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAssignForDA.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAssignForDA.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAssignForDA.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAssignForDA.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAssignForDE.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAssignForDE.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAssignForDE.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAssignForDE.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmUploadImages.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmUploadImages.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmUploadImages.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmUploadImages.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageAttributes.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageAttributes.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageAttributes.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageAttributes.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageUsers.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageUsers.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageUsers.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageUsers.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageGroups.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageGroups.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageGroups.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageGroups.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageEmployees.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageEmployees.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageEmployees.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageEmployees.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmMaster.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmMaster.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmMaster.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmMaster.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmLogin.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmLogin.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmLogin.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmLogin.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmMain.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmMain.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmMain.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmMain.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageForms.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageForms.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageForms.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageForms.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Globals\Types.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Globals\Types.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Library\AuditTrail.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Library\AuditTrail.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Library\DataLayer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Library\DataLayer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Library\EmailAgent.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Library\EmailAgent.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Library\EventLogger.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Library\EventLogger.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Library\FormHelper.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Library\FormHelper.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Library\MsgBox.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Library\MsgBox.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Menus\MenuCollection.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Menus\MenuCollection.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Menus\MenuElement.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Menus\MenuElement.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Menus\NavigationMenu.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Menus\NavigationMenu.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="My Project\AssemblyInfo.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\My Project\AssemblyInfo.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="My Project\Application.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\My Project\Application.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="My Project\Resources.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\My Project\Resources.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="My Project\Settings.Designer.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\My Project\Settings.Designer.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Globals\Utility.vb" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Globals\Utility.vb">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="app.config" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\app.config">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="My Project\Application.myapp" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\My Project\Application.myapp">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="My Project\Settings.settings" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\My Project\Settings.settings">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAttributeType.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAttributeType.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmReportFilter.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmReportFilter.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmDataApproval.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmDataApproval.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmDataEntry.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmDataEntry.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAssignForDA.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAssignForDA.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmAssignForDE.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmAssignForDE.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmUploadImages.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmUploadImages.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageAttributes.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageAttributes.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageUsers.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageUsers.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageGroups.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageGroups.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageEmployees.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageEmployees.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmMaster.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmMaster.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmLogin.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmLogin.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmMain.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmMain.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="Forms\frmManageForms.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\Forms\frmManageForms.resx">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="My Project\Resources.resx" Description="File successfully backed up as E:\Exit Final\DigiArchive\DigiArchive\Backup\My Project\Resources.resx">
+</Event><Event ErrorLevel="1" Project="DigiArchive" Source="DigiArchive.vbproj" Description="Your project is targeting .NET Framework 2.0 or 3.0. If your project uses assemblies requiring a newer .NET Framework, your project will fail to build. You can change the .NET Framework version by clicking Properties on the project menu and then selecting a new version in the '.NET Framework' dropdown box. (In Visual Basic, this is located on the Compile tab by clicking the 'Advanced Compiler Options...' button.)">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="DigiArchive.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="DigiArchive" Source="DigiArchive.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="DigiArchive.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="DigiArchive.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="DigiArchive" Source="DigiArchive.vbproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>
